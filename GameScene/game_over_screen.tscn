@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://bexou61jdm65a"]
+
+[ext_resource type="Script" uid="uid://4btoesthdgav" path="res://GameScene/game_over_screen.gd" id="1_ayqwe"]
+[ext_resource type="LabelSettings" uid="uid://dpst0dqg0lawb" path="res://Resources/score.tres" id="1_xb3r8"]
+[ext_resource type="LabelSettings" uid="uid://bshua7jxpduly" path="res://Resources/highscore.tres" id="3_y2ci4"]
+
+[node name="GameOverScreen" type="CanvasLayer" unique_id=226287000]
+script = ExtResource("1_ayqwe")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=39003494]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.99441487, 1)
+color = Color(0.41, 0.41, 0.41, 0.63529414)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=886823243]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1961634182]
+layout_mode = 2
+theme_override_font_sizes/font_size = 159
+text = "Game
+Over"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=408112705]
+layout_mode = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer" unique_id=1726710299]
+layout_mode = 2
+text = "Total Score:  "
+label_settings = ExtResource("1_xb3r8")
+
+[node name="Label2" type="Label" parent="VBoxContainer/HBoxContainer" unique_id=540614985]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "0"
+label_settings = ExtResource("1_xb3r8")
+horizontal_alignment = 1
+
+[node name="Retry" type="Button" parent="VBoxContainer" unique_id=1185387144]
+layout_mode = 2
+theme_override_font_sizes/font_size = 95
+text = "Retry"
+
+[node name="Menu" type="Button" parent="VBoxContainer" unique_id=819324489]
+layout_mode = 2
+theme_override_font_sizes/font_size = 95
+text = "Menu"
+
+[node name="exit" type="Button" parent="VBoxContainer" unique_id=764385307]
+layout_mode = 2
+theme_override_font_sizes/font_size = 95
+text = "Exit"
+
+[node name="Label2" type="Label" parent="VBoxContainer" unique_id=730010476]
+layout_mode = 2
+text = "New High Score!"
+label_settings = ExtResource("3_y2ci4")
+horizontal_alignment = 1
+
+[connection signal="button_down" from="VBoxContainer/Retry" to="." method="_on_retry_button_down"]
+[connection signal="button_down" from="VBoxContainer/Menu" to="." method="_on_menu_button_down"]
+[connection signal="button_down" from="VBoxContainer/exit" to="." method="_on_exit_button_down"]

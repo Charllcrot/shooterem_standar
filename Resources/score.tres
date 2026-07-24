@@ -1,0 +1,5 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://dpst0dqg0lawb"]
+
+[resource]
+font_size = 43
+font_color = Color(1, 0.9166666, 0, 1)

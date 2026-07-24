@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dkujokpcc4qgh"]
+
+[ext_resource type="Script" uid="uid://cvaachdu1dv8e" path="res://Enemies/forward_enemy.gd" id="1_2vbxk"]
+[ext_resource type="Texture2D" uid="uid://5ym5f5tc0lgp" path="res://icon.svg" id="1_ulyxj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2vbxk"]
+size = Vector2(126, 123)
+
+[node name="ForwardEnemy" type="CharacterBody2D" unique_id=287607040 groups=["Enemy"]]
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("1_2vbxk")
+speed = 200
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1507747038]
+modulate = Color(0.31, 0, 0.31, 1)
+texture = ExtResource("1_ulyxj")
+flip_v = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1625404961]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_2vbxk")

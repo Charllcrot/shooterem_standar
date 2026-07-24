@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://bc0jvfgcbv3t8"]
+
+[ext_resource type="Texture2D" uid="uid://5ym5f5tc0lgp" path="res://icon.svg" id="1_oul6g"]
+[ext_resource type="Script" uid="uid://bfxpo4pbl0jek" path="res://player/player.gd" id="1_rkbax"]
+[ext_resource type="PackedScene" uid="uid://cq0mh3fjysepo" path="res://Bullet/bullet.tscn" id="2_g1dw6"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_37x14"]
+radius = 66.189125
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g1dw6"]
+radius = 89.140335
+
+[node name="player" type="CharacterBody2D" unique_id=1679446225 node_paths=PackedStringArray("bullet_spawn")]
+script = ExtResource("1_rkbax")
+bullet_scene = ExtResource("2_g1dw6")
+bullet_spawn = NodePath("BulletSpawn")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2127190607]
+texture = ExtResource("1_oul6g")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1213437419]
+shape = SubResource("CircleShape2D_37x14")
+
+[node name="Timer" type="Timer" parent="." unique_id=801555477]
+wait_time = 0.5
+autostart = true
+
+[node name="BulletSpawn" type="Node2D" parent="." unique_id=822035814]
+position = Vector2(0, -118)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=933727024]
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1697050281]
+shape = SubResource("CircleShape2D_g1dw6")
+debug_color = Color(0.99748033, 0, 0.17495006, 0.41960785)
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
