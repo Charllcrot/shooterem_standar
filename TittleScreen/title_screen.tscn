@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://be5up6da3pa3p"]
 
-[ext_resource type="Script" uid="uid://bdw3e27jyp8yc" path="res://PantallaDeTítulo/pantalla_título.gd" id="1_jpnb6"]
-[ext_resource type="LabelSettings" uid="uid://bshua7jxpduly" path="res://Resources/highscore.tres" id="1_k6dpc"]
+[ext_resource type="Script" path="res://PantallaDeTítulo/pantalla_título.gd" id="1_2ud0q"]
+[ext_resource type="LabelSettings" uid="uid://bshua7jxpduly" path="res://Resources/highscore.tres" id="2_03wug"]
 
 [node name="PantallaTítulo" type="Control" unique_id=240044519]
 layout_mode = 3
@@ -10,7 +10,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_jpnb6")
+script = ExtResource("1_2ud0q")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=192502674]
 layout_mode = 0
@@ -31,12 +31,12 @@ alignment = 1
 [node name="Label2" type="Label" parent="VBoxContainer/HBoxContainer" unique_id=1071464407]
 layout_mode = 2
 text = "Highscore: "
-label_settings = ExtResource("1_k6dpc")
+label_settings = ExtResource("2_03wug")
 
 [node name="Label" type="Label" parent="VBoxContainer/HBoxContainer" unique_id=1298457769]
 layout_mode = 2
 text = "0"
-label_settings = ExtResource("1_k6dpc")
+label_settings = ExtResource("2_03wug")
 
 [node name="Play" type="Button" parent="VBoxContainer" unique_id=1294147482]
 layout_mode = 2

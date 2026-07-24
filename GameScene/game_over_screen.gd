@@ -39,7 +39,7 @@ func _on_retry_button_down():
 
 
 func _on_menu_button_down():
-	get_tree().change_scene_to_file("res://PantallaDeTítulo/pantalla_título.tscn")
+	get_tree().change_scene_to_file("res://TittleScreen/title_screen.tscn")
 
 
 func _on_exit_button_down():
