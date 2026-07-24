@@ -1,5 +1,8 @@
 [gd_resource type="LabelSettings" format=3 uid="uid://dpst0dqg0lawb"]
 
+[ext_resource type="FontFile" uid="uid://c0uovnyopvpjr" path="res://Resources/astronomus/Astronomus.ttf" id="1_8jo0k"]
+
 [resource]
+font = ExtResource("1_8jo0k")
 font_size = 43
 font_color = Color(1, 0.9166666, 0, 1)

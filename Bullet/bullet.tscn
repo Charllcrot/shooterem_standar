@@ -1,9 +1,7 @@
 [gd_scene format=3 uid="uid://cq0mh3fjysepo"]
 
 [ext_resource type="Script" uid="uid://p7cbujsl1s6s" path="res://Bullet/bullet.gd" id="1_2dao8"]
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_v2uyx"]
-load_path = "res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex"
+[ext_resource type="Texture2D" uid="uid://ciyftypgqeghr" path="res://Assets/Sprites/bullet.png" id="2_4qwpv"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_37x14"]
 size = Vector2(32, 64)
@@ -17,8 +15,8 @@ collision_mask = 6
 script = ExtResource("1_2dao8")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=651141697]
-scale = Vector2(0.25, 0.5)
-texture = SubResource("CompressedTexture2D_v2uyx")
+scale = Vector2(22, 32)
+texture = ExtResource("2_4qwpv")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1832914149]
 scale = Vector2(0.6618527, 0.5086925)

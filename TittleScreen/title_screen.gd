@@ -4,6 +4,7 @@ var content = 0
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
+	Score.score = 0
 	var file = 0
 	if !FileAccess.file_exists("user://highscore.txt"):
 		file = FileAccess.open("user://highscore.txt", FileAccess.WRITE)

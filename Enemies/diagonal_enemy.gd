@@ -28,5 +28,10 @@ func _physics_process(__delta):
 	move_and_slide()
 
 func _die():
+	$AudioStreamPlayer2D.play()
 	Score.add_points(1)
+	var timer: Timer = Timer.new()
+	add_child(timer)
+	timer.start(0.15)
+	await timer.timeout
 	queue_free()

@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://dfnk6xfrqng41"]
 
 [ext_resource type="Script" uid="uid://c11nga6eccclb" path="res://Enemies/diagonal_enemy.gd" id="1_3l84n"]
-[ext_resource type="Texture2D" uid="uid://5ym5f5tc0lgp" path="res://icon.svg" id="1_gl5uo"]
+[ext_resource type="Texture2D" uid="uid://ddh0xwm1jlk34" path="res://Assets/Sprites/diagonal_enemy.png" id="2_3l84n"]
+[ext_resource type="AudioStream" uid="uid://drfkp2cg6o2wf" path="res://Assets/Sounds/Boom.wav" id="2_f3rdc"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gl5uo"]
 size = Vector2(130, 130)
@@ -11,9 +12,15 @@ collision_layer = 4
 script = ExtResource("1_3l84n")
 GeneralSpeed = Vector2(200, 250)
 
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=2106441149]
+rotation = 2.3561945
+scale = Vector2(4.0569496, 4.0626106)
+stream = ExtResource("2_f3rdc")
+
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1244053948]
-modulate = Color(0.30980393, 0, 0.30980393, 1)
-texture = ExtResource("1_gl5uo")
+rotation = 2.3561945
+scale = Vector2(4.0569496, 4.0626106)
+texture = ExtResource("2_3l84n")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1235644759]
 shape = SubResource("RectangleShape2D_gl5uo")

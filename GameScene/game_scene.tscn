@@ -7,6 +7,8 @@
 [ext_resource type="Script" uid="uid://cbn312tmpusyy" path="res://GameScene/enemies_contained.gd" id="4_e2ns8"]
 [ext_resource type="PackedScene" uid="uid://bexou61jdm65a" path="res://GameScene/game_over_screen.tscn" id="6_5b1ro"]
 [ext_resource type="LabelSettings" uid="uid://bshua7jxpduly" path="res://Resources/highscore.tres" id="6_ecvex"]
+[ext_resource type="Texture2D" uid="uid://07w5d6aflbsi" path="res://Assets/Sprites/UI_enhancer.png" id="6_oat8o"]
+[ext_resource type="LabelSettings" uid="uid://5bwmmf3amo6m" path="res://TittleScreen/UI_Enhance.tres" id="7_kd12v"]
 
 [sub_resource type="ImageTexture" id="ImageTexture_5b1ro"]
 
@@ -49,6 +51,11 @@ script = ExtResource("4_e2ns8")
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=1911390883]
 
+[node name="UiEnhancer" type="Sprite2D" parent="UI" unique_id=816160449]
+position = Vector2(545, -39.999992)
+scale = Vector2(39.84219, -10.326877)
+texture = ExtResource("6_oat8o")
+
 [node name="HBoxContainer" type="HBoxContainer" parent="UI" unique_id=290084443]
 offset_right = 306.0
 offset_bottom = 101.0
@@ -57,11 +64,13 @@ offset_bottom = 101.0
 layout_mode = 2
 theme_override_font_sizes/font_size = 73
 text = "Points: "
+label_settings = ExtResource("7_kd12v")
 
 [node name="Points" type="Label" parent="UI/HBoxContainer" unique_id=261083533]
 layout_mode = 2
 theme_override_font_sizes/font_size = 73
 text = "0"
+label_settings = ExtResource("7_kd12v")
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="UI" unique_id=857557673]
 offset_left = 611.0

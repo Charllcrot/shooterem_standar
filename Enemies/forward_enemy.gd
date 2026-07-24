@@ -17,6 +17,10 @@ func _physics_process(delta):
 
 
 func _die():
+	$AudioStreamPlayer2D.play()
 	Score.add_points(1)
-	# make some cool particule stuff
+	var timer: Timer = Timer.new()
+	add_child(timer)
+	timer.start(0.15)
+	await timer.timeout
 	queue_free()
